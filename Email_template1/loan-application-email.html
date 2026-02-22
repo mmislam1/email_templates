@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Received – LoanApp</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&family=Overlock:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #e8edf2;
+      font-family: 'DM Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      
+    }
+
+    .email-wrapper {
+      max-width: 480px;
+      margin: 0 auto;
+      background: #e8edf2;
+    }
+
+    /* ── Header ── */
+    .header {
+      background: #ffffff;
+      padding: 10px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: left;
+    }
+    .header .logo {
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 18px;
+      letter-spacing: 0.04em;
+      display: flex;
+      align-items: center;
+      justify-content: left;
+    }
+    .header .image {
+      
+      height:70px;
+      width:140px;
+    }
+
+    /* ── Body bg ── */
+    .body-bg {
+      
+      background: linear-gradient(to bottom right, #110120, #f99422);
+
+      padding: 28px 20px 20px 20px;
+    }
+
+    /* ── Main card ── */
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 40px 32px 36px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+
+    .success-icon {
+      width: 60px;
+      height: 60px;
+      background: #06811a;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+    }
+    .success-icon svg {
+      width: 28px;
+      height: 28px;
+      stroke: #fff;
+      stroke-width: 2.5;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .card-title {
+      font-family: 'DM Sans', serif;
+      font-size: 26px;
+      color: #130031;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .card-subtitle {
+      font-size: 14px;
+      color: #130031;
+      text-align: center;
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+
+    /* ── Details table ── */
+    .details {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .details tr {
+      border-bottom: 1px solid #f0f2f5;
+    }
+    .details tr:last-child {
+      border-bottom: none;
+    }
+    .details td {
+      padding: 14px 0;
+      font-size: 14px;
+    }
+    .details td:first-child {
+      color: #130031;
+      font-weight: 400;
+    }
+    .details td:last-child {
+      color: #130031;
+      font-weight: 500;
+      text-align: right;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #fdf6dc;
+      color: #b8860b;
+      border: 1px solid #f0d878;
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    /* ── CTA Button ── */
+    .cta-wrap {
+      margin-top: 30px;
+      text-align: center;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: #130031;
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 15px 48px;
+      border-radius: 10px;
+      letter-spacing: 0.01em;
+    }
+
+    /* ── What's Next ── */
+    .next-box {
+      background: #ffffffcc;
+      border: 1px solid #130031;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 20px 20px 0;
+      font-size: 13.5px;
+      color: #130031;
+      line-height: 1.6;
+    }
+    .next-box strong {
+      font-weight: 700;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: #130031;
+      padding: 28px 20px 32px;
+      text-align: center;
+      color: #fff;
+    }
+    .footer .help-label {
+      font-size: 13px;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+    .footer .contact {
+      font-size: 13.5px;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .social-icons a {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #e2e7ef;
+      color: #130031;
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+    .footer .legal {
+      font-size: 11.5px;
+      color: #ffffff;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+
+<div class="email-wrapper">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo"><img  class="image" src="https://philipay.co.uk/wp-content/uploads/2025/07/PhiliPay-Final-Submite-Logo_High-res-icon-web-use-copy-2-e1753988593531.png" alt="philipay_logo"></div>
+  </div>
+
+  <!-- Body -->
+  <div class="body-bg">
+
+    <!-- Main Card -->
+    <div class="card">
+
+      <!-- Success Icon -->
+      <div class="success-icon">
+        <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+
+      <h1 class="card-title">Application Received!</h1>
+      <p class="card-subtitle">
+        Thank you for submitting your loan application. We've<br />
+        received your request and are reviewing it.
+      </p>
+
+      <!-- Details -->
+      <table class="details">
+        <tr>
+          <td>Application ID</td>
+          <td>LA2026-0458</td>
+        </tr>
+        <tr>
+          <td>Loan Amount</td>
+          <td>$50,000</td>
+        </tr>
+        <tr>
+          <td>Submitted Date</td>
+          <td>Feb 20, 2026</td>
+        </tr>
+        <tr>
+          <td>Status</td>
+          <td><span class="badge">Under Review</span></td>
+        </tr>
+      </table>
+
+      <!-- CTA -->
+      <div class="cta-wrap">
+        <a href="#" class="cta-btn">Track Application</a>
+      </div>
+
+    </div>
+    <!-- /card -->
+
+    <!-- What's Next -->
+    <div class="next-box">
+      <strong>What's Next?</strong> Our team will review your application within 24–48 hours. You'll
+      receive an email notification once we complete the review.
+    </div>
+
+  </div>
+  <!-- /body-bg -->
+
+  <!-- Footer -->
+  <div class="footer">
+    <p class="help-label">Need Help?</p>
+    <p class="contact">support@loanapp.com | 1-800-LOAN-APP</p>
+    <div class="social-icons">
+      <a href="#">f</a>
+      <a href="#">in</a>
+      <a href="#">tw</a>
+    </div>
+    <p class="legal">
+      © 2026 LoanApp. All rights reserved.<br />
+      123 Financial Street, New York, NY 10004
+    </p>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Received – LoanApp</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&family=Overlock:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #e8edf2;
+      font-family: 'DM Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      
+    }
+
+    .email-wrapper {
+      max-width: 480px;
+      margin: 0 auto;
+      background: #e8edf2;
+    }
+
+    /* ── Header ── */
+    .header {
+      background: #ffffff;
+      padding: 10px 28px 0px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: left;
+    }
+    .header .logo {
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 18px;
+      letter-spacing: 0.04em;
+      display: flex;
+      align-items: center;
+      justify-content: left;
+    }
+    .header .image {
+      
+      height:70px;
+      width:140px;
+    }
+
+    /* ── Body bg ── */
+    .body-bg {
+      
+      background: #fff;
+
+      padding: 0px 20px 20px 20px;
+    }
+
+    /* ── Main card ── */
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      /*box-shadow: 0 2px 12px rgba(0,0,0,0.06);*/
+    }
+
+    .success-icon {
+      width: 60px;
+      height: 60px;
+      background: #06811a;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+    }
+    .success-icon svg {
+      width: 28px;
+      height: 28px;
+      stroke: #fff;
+      stroke-width: 2.5;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .card-title {
+      font-family: 'DM Sans', serif;
+      font-size: 26px;
+      color: #130031;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .card-subtitle {
+      font-size: 14px;
+      color: #130031;
+      text-align: center;
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+
+    /* ── Details table ── */
+    .details {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .details tr {
+      border-bottom: 1px solid #f0f2f5;
+    }
+    .details tr:last-child {
+      border-bottom: none;
+    }
+    .details td {
+      padding: 14px 0;
+      font-size: 14px;
+    }
+    .details td:first-child {
+      color: #130031;
+      font-weight: 400;
+    }
+    .details td:last-child {
+      color: #130031;
+      font-weight: 500;
+      text-align: right;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #fdf6dc;
+      color: #b8860b;
+      border: 1px solid #f0d878;
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    /* ── CTA Button ── */
+    .cta-wrap {
+      margin-top: 30px;
+      text-align: center;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: #130031;
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 15px 48px;
+      border-radius: 10px;
+      letter-spacing: 0.01em;
+    }
+
+    /* ── What's Next ── */
+    .next-box {
+      background: #ffffffcc;
+      border: 1px solid #130031;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 20px 20px 0;
+      font-size: 13.5px;
+      color: #130031;
+      line-height: 1.6;
+    }
+    .next-box strong {
+      font-weight: 700;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: #130031;
+      padding: 28px 20px 32px;
+      text-align: center;
+      color: #fff;
+    }
+    .footer .help-label {
+      font-size: 13px;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+    .footer .contact {
+      font-size: 13.5px;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .social-icons a {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #e2e7ef;
+      color: #130031;
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+    .footer .legal {
+      font-size: 11.5px;
+      color: #ffffff;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+
+<div class="email-wrapper">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo"><img  class="image" src="https://philipay.co.uk/wp-content/uploads/2025/07/PhiliPay-Final-Submite-Logo_High-res-icon-web-use-copy-2-e1753988593531.png" alt="philipay_logo"></div>
+  </div>
+
+  <!-- Body -->
+  <div class="body-bg">
+
+    <!-- Main Card -->
+    <div class="card">
+
+      <!-- ===== EMAIL BODY – drop this block inside your existing email template ===== -->
+
+     <table width="100%" border="0" cellspacing="0" cellpadding="0" style="font-family: Arial, Helvetica, sans-serif">
+    <tr>
+        <td align="center">
+            <table width="100%" border="0" cellspacing="0" cellpadding="0" style="background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+    url('logo1.png');
+    
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: contain;border-radius: 12px; padding: 10px;">
+                
+                <tr>
+                    <td align="center" style="padding-bottom: 20px;">
+                        <div style="background-color: #fee2e2; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items:center; justify-content:center; line-height: 60px; color: #dc2626; font-size: 30px; font-weight: bold;">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: block;">
+                    <path d="M12 9V14M12 17.01L12.01 16.998M10.29 3.86L1.82 18C1.64537 18.3024 1.55299 18.645 1.55196 18.9935C1.55093 19.342 1.64127 19.6848 1.81405 19.9878C1.98682 20.2908 2.23543 20.5435 2.53535 20.7208C2.83526 20.8981 3.1755 20.9937 3.52 21H20.48C20.8245 20.9937 21.1647 20.8981 21.4647 20.7208C21.7646 20.5435 22.0132 20.2908 22.1859 19.9878C22.3587 19.6848 22.4491 19.342 22.448 18.9935C22.447 18.645 22.3546 18.3024 22.18 18L13.71 3.86C13.5317 3.56611 13.2807 3.32314 12.9812 3.1545C12.6817 2.98585 12.3438 2.89722 12 2.89722C11.6562 2.89722 11.3183 2.98585 11.0188 3.1545C10.7193 3.32314 10.4683 3.56611 10.29 3.86V3.86Z" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="center" style="padding-bottom: 10px;">
+                        <h1 style="margin: 0; font-size: 24px; color: #1f2937; font-weight: 500;">Application Update</h1>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" style="padding-bottom: 30px;">
+                        <p style="margin: 0; font-size: 15px; color: #2c2f35; line-height: 1.5; padding: 0 20px;">
+                            Thank you for applying. After careful review, we are unable to approve your loan application at this time.
+                        </p>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td style="padding-bottom: 30px; border-top: 1px solid #f3f4f6; padding-top: 30px;">
+                        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                            <tr style="height: 40px;">
+                                <td align="left" style="font-size: 18px; color: #100025;">Application ID</td>
+                                <td align="right" style="font-size: 18px; color: #100025; font-weight: 500;">LA2026-0459</td>
+                            </tr>
+                            <tr style="height: 40px;">
+                                <td align="left" style="font-size: 18px; color: #100025;">Requested Amount</td>
+                                <td align="right" style="font-size: 18px; color: #100025; font-weight: 500;">$50,000</td>
+                            </tr>
+                            <tr style="height: 40px;">
+                                <td align="left" style="font-size: 18px; color: #100025;">Review Date</td>
+                                <td align="right" style="font-size: 18px; color: #100025; font-weight: 500;">Feb 20, 2026</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td style="padding-bottom: 20px;">
+                        <table width="100%" border="0" cellspacing="0" cellpadding="15" style="background-color: #fef2f2; border-radius: 8px;">
+                            <tr>
+                                <td style=" padding:15px; border: #ce5252 1px solid; border-radius: 10px;">
+                                    <p style="margin: 0 0 10px 0; font-size: 14px; font-weight: bold; color: #991b1b;">Reason for Decline:</p>
+                                    <p style="margin: 0 0 5px 0; font-size: 14px; color: #991b1b;">• Credit score below minimum requirement</p>
+                                    <p style="margin: 0; font-size: 14px; color: #991b1b;">• Insufficient income documentation</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td style="padding-bottom: 40px;">
+                        <table width="100%" border="0" cellspacing="0" cellpadding="15" style="background-color: #eff6ff; border-radius: 8px; border: 1px solid #0360d8;">
+                            <tr>
+                                <td>
+                                    <p style="margin: 0; padding:15px; font-size: 14px; line-height: 1.5; color: #1e40af;">
+                                        <strong style="color: #1e3a8a;">We're here to help:</strong> Our loan advisors can guide you on improving your eligibility. You can reapply after 90 days or explore alternative loan options.
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="center" style="padding-bottom: 25px;">
+                        <a href="#" style="background-color: #130031; color: #ffffff; padding: 14px 35px; text-decoration: none; border-radius: 6px; font-size: 16px; font-weight: 500; display: inline-block;">Speak to Advisor</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <a href="#" style="color: #1e3a8a; font-size: 14px; text-decoration: none;">Learn About Eligibility Requirements</a>
+                    </td>
+                </tr>
+
+            </table>
+        </td>
+    </tr>
+</table>
+
+<!-- ===== END EMAIL BODY ===== -->
+    </div>
+    <!-- /card -->
+
+    <!-- What's Next -->
+    
+  </div>
+  <!-- /body-bg -->
+
+  <!-- Footer -->
+  <div class="footer">
+    <p class="help-label">Need Help?</p>
+    <p class="contact">support@loanapp.com | 1-800-LOAN-APP</p>
+    <div class="social-icons">
+      <a href="#">f</a>
+      <a href="#">in</a>
+      <a href="#">tw</a>
+    </div>
+    <p class="legal">
+      © 2026 LoanApp. All rights reserved.<br />
+      123 Financial Street, New York, NY 10004
+    </p>
+  </div>
+
+</div>
+</body>
+</html>
